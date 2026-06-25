@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="以电影 Jet Boy 纪念演员 Branden Nadon，并向导演 Dave Schultz 送上祝福的纪念网站。"
+    />
+    <title>Jet Boy | Branden Nadon 纪念页</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到首页">JET BOY</a>
+      <nav class="nav" aria-label="页面导航">
+        <a href="#tribute">纪念</a>
+        <a href="#covers">封面</a>
+        <a href="#gallery">影像</a>
+        <a href="#messages">留言</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-bg" src="./assets/cover-dvd.jpg" alt="Jet Boy 电影封面" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="kicker">A memorial inspired by Dave Schultz's film</p>
+          <h1 id="hero-title">Jet Boy</h1>
+          <p class="hero-copy">
+            以这部温柔而刺痛的电影，纪念演员 Branden Nadon。愿他在银幕上留下的眼神、沉默与勇气，被更多人记住。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#messages">写下留言</a>
+            <a class="button ghost" href="#tribute">阅读纪念</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="tribute" class="tribute section-band">
+        <div class="section-inner two-column">
+          <div class="copy-block">
+            <p class="section-label">For Branden Nadon</p>
+            <h2>献给曾在《Jet Boy》中点亮角色生命的演员</h2>
+            <p>
+              Branden Nadon 在《Jet Boy》中饰演 Nathan，他把少年脆弱、倔强和渴望被爱的一面留在了画面里。
+              这不是一个喧闹的纪念页，而是一处安静的停留：让喜欢这部电影的人可以重新看见他，也把迟来的祝福放在这里。
+            </p>
+            <p>
+              愿他的作品继续被发现，愿那些因电影而相遇的人，在这里留下一句话、一束光、一段记忆。
+            </p>
+          </div>
+          <figure class="portrait-panel">
+            <img src="./assets/branden-nadon.jpg" alt="Branden Nadon 本人照片" />
+            <figcaption>Branden Nadon</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="director section-band warm" aria-labelledby="director-title">
+        <div class="section-inner director-layout">
+          <div>
+            <p class="section-label">For Dave Schultz</p>
+            <h2 id="director-title">也把祝福送给导演 Dave Schultz</h2>
+          </div>
+          <p>
+            谢谢 Dave Schultz 创作《Jet Boy》，让 Nathan 的故事被看见，也让 Branden Nadon 的表演有了长久停驻的地方。
+            愿导演继续被观众记住，愿这部电影在更多人的回望中获得新的生命。
+          </p>
+        </div>
+      </section>
+
+      <section id="covers" class="covers section-band" aria-labelledby="covers-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="section-label">The Covers</p>
+            <h2 id="covers-title">四张封面，四种凝望</h2>
+          </div>
+          <div class="cover-grid">
+            <figure>
+              <img src="./assets/cover-dvd.jpg" alt="Jet Boy DVD 封面" />
+              <figcaption>DVD Video</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/cover-poster.jpg" alt="Jet Boy 电影海报封面" />
+              <figcaption>Film Poster</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/cover-bluray.jpg" alt="Jet Boy 蓝光封面" />
+              <figcaption>Special Edition</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/cover-directors.jpg" alt="Jet Boy 导演版封面" />
+              <figcaption>Director's Edition</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery section-band dark" aria-labelledby="gallery-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="section-label">Moments From Jet Boy</p>
+            <h2 id="gallery-title">留在电影里的片刻</h2>
+          </div>
+          <div class="gallery-strip">
+            <img src="./assets/scene-arm.jpg" alt="Jet Boy 电影片段：少年坐在暗处" />
+            <img src="./assets/scene-fence.jpg" alt="Jet Boy 电影片段：少年靠在木栏旁" />
+            <img src="./assets/scene-diner.jpg" alt="Jet Boy 电影片段：餐厅桌前" />
+            <img src="./assets/scene-walk.jpg" alt="Jet Boy 电影片段：两人在街边交谈" />
+          </div>
+        </div>
+      </section>
+
+      <section id="messages" class="messages section-band" aria-labelledby="messages-title">
+        <div class="section-inner messages-layout">
+          <div class="message-intro">
+            <p class="section-label">Guestbook</p>
+            <h2 id="messages-title">给 Branden Nadon 的留言板</h2>
+            <p>
+              写下一句想对他说的话，或写下你和《Jet Boy》相遇的瞬间。留言会保存在当前浏览器中，刷新页面后仍会留在这里。
+            </p>
+          </div>
+
+          <form class="message-form" id="message-form">
+            <label>
+              <span>你的名字</span>
+              <input id="name" name="name" maxlength="28" placeholder="例如：Shaaky" required />
+            </label>
+            <label>
+              <span>留言</span>
+              <textarea
+                id="message"
+                name="message"
+                maxlength="240"
+                placeholder="写下你的纪念、祝福或想说的话"
+                required
+              ></textarea>
+            </label>
+            <button class="button primary" type="submit">发布留言</button>
+          </form>
+
+          <div class="message-list" id="message-list" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>如果你想要获取jetboy周边可以加shaaky微信：Hyum_520</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
